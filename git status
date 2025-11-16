@@ -1,0 +1,11 @@
+[33mcommit 0f34a22be7a5d66c9042c2c60152794c0457df08[m	refs/heads/main[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m)[m
+Author: Sushanth Reddy <sushanthreddypuppala@gmail.com>
+Date:   Sun Nov 16 20:52:08 2025 +0530
+
+    Remove openai_service.dart file containing secret
+
+[33mcommit 81cdbc83f657554c448ff4d430bc4d482ebf6015[m	refs/heads/main
+Author: Sushanth Reddy <sushanthreddypuppala@gmail.com>
+Date:   Sun Nov 16 20:09:58 2025 +0530
+
+    Initial Commit
